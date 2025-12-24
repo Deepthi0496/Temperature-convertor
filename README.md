@@ -1,0 +1,1 @@
+A temperature converter is a tool used to change temperature values from one unit to another. It commonly converts between Celsius, Fahrenheit, and Kelvin. This helps people understand temperatures used in different countries and fields. Temperature converters are widely used in science, weather reports, and daily life. They make temperature calculations quick and accurate.
